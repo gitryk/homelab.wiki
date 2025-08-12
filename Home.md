@@ -1,4 +1,16 @@
-# Build Order
+## Planning
+
+Planning Detail --- [Link](https://github.com/gitryk/homelab/wiki/Planning)
+
+&nbsp;
+
+## Hardware
+
+Hardware Detail --- [Link](https://github.com/gitryk/homelab/wiki/Hardware)
+
+&nbsp;
+
+## Build Order
 
 01. Install Proxmox VE
 
@@ -11,3 +23,5 @@
 ---
 
 EX01. iVentoy Server Setting --- [Link](https://github.com/gitryk/homelab/blob/main/Build/pxe-iventoy-lxc.md)
+
+&nbsp;
