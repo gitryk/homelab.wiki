@@ -33,7 +33,7 @@
 ## Lenovo Tiny M70q Gen 3
 |Component|Item|
 |---|---|
-|CPU|Intel i5-13600T ES3(Q1BS)|
+|CPU|Intel i9-12900 ES2(QXQ3)|
 |RAM|DDR4-3200 32GB So-Dimm|
 |OS|Proxmox VE 8.4.1|
 |SSD/OS|Samsung PM961 NVMe 120GB|
@@ -43,7 +43,7 @@
 
 &nbsp;
 
-## Lenovo Tiny M720q
+## Lenovo Tiny M720q (Worker)
 |Component|Item|
 |---|---|
 |CPU|Intel i7-8700 ES(QN8H)|
@@ -56,14 +56,14 @@
 
 &nbsp;
 
-## Lenovo Tiny M720q
+## Lenovo Tiny M720q (NAS)
 |Component|Item|
 |---|---|
 |CPU|Intel i7-8700T ES(QN8J)|
 |RAM|DDR4-3200 16GB So-Dimm|
 |OS|TrueNAS Scale 25.04.1|
-|HDD/Data|WD GOLD 2TB * 3|
-|HDD/Backup|Seagate Skyhawk 4TB|
+|SSD/OS|SK Hynix BC501A NVMe 120GB|
+|SSD/Cache|Intel Optane(To be) |
 
 **NAS** / For NFS, iSCSI, S3 Compatible
 
