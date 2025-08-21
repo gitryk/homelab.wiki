@@ -40,6 +40,24 @@ Etc...
 
 ## Software
 
-...
+Code-Server
+
+Gitea
+
+ArgoCD
+
+S3 API Compatible Storage
+
+MetalLB
+
+Traefik
+
+Immich
+
+Supports the S3 API File Browser
+
+Step-CA
+
+iVentoy
 
 &nbsp;
