@@ -35,7 +35,7 @@
 |---|---|
 |CPU|Intel i5-13600 ES3(Q1BQ)|
 |RAM|DDR4-3200 32GB So-Dimm|
-|OS|Proxmox VE 8.4.1|
+|OS|Proxmox VE 9.0|
 |SSD/OS|Samsung PM961 NVMe 120GB|
 |SSD/Data|Micron MX500 SATA 1TB|
 
@@ -62,8 +62,9 @@
 |CPU|Intel i7-8700T ES(QN8J)|
 |RAM|DDR4-3200 16GB So-Dimm|
 |OS|TrueNAS Scale 25.04.1|
+|HBA|LSI SAS 9300-8e + Custom Cooler|
 |SSD/OS|SK Hynix BC501A NVMe 120GB|
-|SSD/Cache|Intel Optane(To be) |
+|SSD/Cache|Intel Optane Memory M10 64GB |
 
 **NAS** / For NFS, iSCSI, S3 Compatible
 
