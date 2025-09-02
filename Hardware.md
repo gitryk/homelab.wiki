@@ -33,7 +33,7 @@
 ## Lenovo Tiny M70q Gen 3
 |Component|Item|
 |---|---|
-|CPU|Intel i9-12900 ES2(QXQ3)|
+|CPU|Intel i5-13600 ES3(Q1BQ)|
 |RAM|DDR4-3200 32GB So-Dimm|
 |OS|Proxmox VE 8.4.1|
 |SSD/OS|Samsung PM961 NVMe 120GB|
