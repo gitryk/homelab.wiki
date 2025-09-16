@@ -12,10 +12,10 @@ Infra Diagram
 
 |Range|Host|Domain|Note|
 |:---:|---|---|---|
-|001|OpenWrt|router|Redmi AX6000|
-|002||dns|Preserved|
-|003||||
-|004||||
+|001|OpenWrt|router+dns|Redmi AX6000|
+|002||||
+|003|ca-root|-|Proxmox VM|
+|004|ca-server|ca|Proxmox LXC|
 |005|Proxmox VE|pve|Lenovo M70q|
 |006|Proxmox BS|pbs|Preserved|
 |007|NAS|nas|Lenovo M720q|
