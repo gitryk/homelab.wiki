@@ -20,7 +20,7 @@ Infra Diagram
 |006|Proxmox BS|pbs|Preserved|
 |007|NAS|nas|Lenovo M720q|
 |008||||
-|009|iVentoy|pxe|LXC|
+|009|iVentoy|-|LXC|
 |010|Control-Plane VIP|k8s||
 |011|Control-Plane-001||Radxa X4|
 |012|Control-Plane-002||Radxa X4|
