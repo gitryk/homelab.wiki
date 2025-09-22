@@ -7,28 +7,16 @@
 
 &nbsp;
 
-## keepLink 10-Port PoE Switch
-[Spec]
-
-&nbsp;
-
-## Radxa X4
-|Component|Item|
-|---|---|
-|CPU|Intel Core N100|
-|RAM|LPDDR5-4800 4GB|
-|OS|Talos Linux v1.10|
-|SSD/OS|SK Hynix BC501A NVMe 128GB|
-
-**Kubernetes Cluster For Control-Plane** / Running on 3 units.
-
-&nbsp;
-
 ## 6Bay HDD Enclosure
 .
 
 &nbsp;
 
+## HJS-480-0-24
+
+.
+
+&nbsp;
 
 ## Lenovo Tiny M70q Gen 3
 |Component|Item|
@@ -70,4 +58,19 @@
 
 &nbsp;
 
-## HJS-480-0-24
+## Radxa X4
+|Component|Item|
+|---|---|
+|CPU|Intel Core N100|
+|RAM|LPDDR5-4800 4GB|
+|OS|Talos Linux v1.10|
+|SSD/OS|SK Hynix BC501A NVMe 128GB|
+
+**Kubernetes Cluster For Control-Plane** / Running on 3 units.
+
+&nbsp;
+
+## keepLink 10-Port PoE Switch
+[Spec]
+
+&nbsp;
