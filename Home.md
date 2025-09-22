@@ -6,7 +6,7 @@ Planning Detail --- [Link](https://github.com/gitryk/homelab/wiki/Planning)
 
 ## Hardware
 
-Hardware Detail --- [Link](https://github.com/gitryk/homelab/wiki/Hardware)
+Hardware Spec --- [Link](https://github.com/gitryk/homelab/wiki/Hardware)
 
 &nbsp;
 
