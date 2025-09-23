@@ -3,7 +3,12 @@
 &nbsp;
 
 ## Aluminum Profile Rack
-[Spec]
+|Component|Item|Remark|
+|---|---|---|
+|Frame|2020 Aluminum Profile||
+|Outline Plate|Tinted Polycarbonate 4.5T|Smog Black|
+|Door Plate|Tinted Polycarbonate 3T|Smog Black|
+|Rack Rail|RackPath 16U Vertical Server Rack Rail|[Link](https://www.amazon.com/RackPath-Vertical-Server-Build-Screws/dp/B09FJQDYL1)|
 
 &nbsp;
 
