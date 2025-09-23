@@ -1,5 +1,5 @@
 # Overview
-![Rack_Architecture](https://raw.githubusercontent.com/gitryk/homelab/main/Images/Rack.png)
+![Rack_Architecture](https://raw.githubusercontent.com/gitryk/homelab/main/Images/Hardware/Rack.png)
 &nbsp;
 
 ## Aluminum Profile Rack
@@ -13,17 +13,47 @@
 &nbsp;
 
 ## 6Bay HDD Enclosure
-.
+
+<img src="https://raw.githubusercontent.com/gitryk/homelab/main/Images/Hardware/HDD-01.jpg" width="50%" height="50%">
+
+<img src="https://raw.githubusercontent.com/gitryk/homelab/main/Images/Hardware/HDD-02.jpg" width="50%" height="50%">
+
+<img src="https://raw.githubusercontent.com/gitryk/homelab/main/Images/Hardware/HDD-03.jpg" width="50%" height="50%">
+
+|Component|Item|Remark|
+|---|---|---|
+|Case|3D Print Model by Seller|120x185x236|
+|Backplane|nas-03-6p|Seller-made PCB|
+|Cable|4x SATA to SFF-8644|2EA|
+|Fan|Thermalright TL-C12C|120mm Fan|
+|PSU|12V 10A Adapter|5525|
+|ACC|DC to DC StepDown Module|-|
+
+buy on Xianyu
 
 &nbsp;
 
 ## HJS-480-0-24
 
-.
+<img src="https://raw.githubusercontent.com/gitryk/homelab/main/Images/Hardware/smps.png" width="40%" height="40%">
+
+|Category|Spec|Remark|
+|---|---|---|
+|Input Voltage|AC110/220V|-|
+|Output Voltage|DC0-24V 20A|Adjustable|
+|Rated power|480W|-|
+|Size|215x115x50|-|
+
+It Used with Lenovo Slimtip 135w Cable that length-adjusted
+
+buy on Aliexpress 2 Unit
 
 &nbsp;
 
 ## Lenovo Tiny M70q Gen 3
+
+<img src="https://raw.githubusercontent.com/gitryk/homelab/main/Images/Hardware/m70q.png" width="40%" height="40%">
+
 |Component|Item|
 |---|---|
 |CPU|Intel i5-13600 ES3(Q1BQ)|
@@ -37,6 +67,9 @@
 &nbsp;
 
 ## Lenovo Tiny M720q (Worker)
+
+<img src="https://raw.githubusercontent.com/gitryk/homelab/main/Images/Hardware/m720q.jpg" width="50%" height="50%">
+
 |Component|Item|
 |---|---|
 |CPU|Intel i7-8700 ES(QN8H)|
@@ -50,6 +83,9 @@
 &nbsp;
 
 ## Lenovo Tiny M720q (NAS)
+
+```Same Picture Previous Section```
+
 |Component|Item|
 |---|---|
 |CPU|Intel i7-8700T ES(QN8J)|
@@ -64,6 +100,10 @@
 &nbsp;
 
 ## Radxa X4
+
+<img src="https://raw.githubusercontent.com/gitryk/homelab/main/Images/Hardware/x4.png" width="30%" height="30%">
+<img src="https://raw.githubusercontent.com/gitryk/homelab/main/Images/Hardware/heatsink_x4.png" width="30%" height="30%">
+
 |Component|Item|
 |---|---|
 |CPU|Intel Core N100|
@@ -75,7 +115,21 @@
 
 &nbsp;
 
-## keepLink 10-Port PoE Switch
-[Spec]
+## KP-9000-10GP-MAC
+
+<img src="https://raw.githubusercontent.com/gitryk/homelab/main/Images/Hardware/poe_switch.png" width="50%" height="50%">
+
+**keepLink 10-Port PoE Switch**
+
+|Category|Spec|Remark|
+|---|---|---|
+|POE+ Port|8 Port|802.3af/at Supported|
+|Uplink Port|2 Port|-|
+|Rated power|135W|-|
+|Switching Capacity|2G|-|
+
+I use a POE switch to power serve the Radxa X4(x3).
+
+buy on Aliexpress
 
 &nbsp;
